@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster</title>
+    <meta name="description" content="An interactive, responsive quiz platform built with modern web technologies.">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <main class="container">
+        <header class="quiz-header">
+            <h1 class="logo">QuizMaster</h1>
+        </header>
+
+        <section id="quiz-container" class="card">
+            <div id="start-screen">
+                <h2>Ready to challenge yourself?</h2>
+                <p>Test your knowledge across various topics in this interactive quiz.</p>
+                <button id="start-btn" class="btn-primary">Start Quiz</button>
+            </div>
+
+            <div id="question-screen" class="hidden">
+                <div class="quiz-meta">
+                    <span id="question-counter">Question 1 of 5</span>
+                    <div class="timer-bar">
+                        <div id="timer-progress"></div>
+                    </div>
+                </div>
+
+                <h2 id="question-text">Loading question...</h2>
+
+                <div id="options-container" class="options-grid">
+
+                </div>
+
+                <div class="quiz-footer">
+                    <button id="next-btn" class="btn-primary hidden">Next Question</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="hidden">
+                <h2>Quiz Completed!</h2>
+                <div class="score-display">
+                    <span id="final-score">0</span>
+                    <span class="score-total">/ <span id="total-questions">0</span></span>
+                </div>
+                <p id="result-message">Great effort!</p>
+
+                <div id="joke-box" class="joke-card hidden">
+                    <div class="joke-header">
+                        <span class="joke-label">Bonus Joke!</span>
+                    </div>
+                    <p id="joke-setup"></p>
+                    <p id="joke-punchline" class="punchline hidden"></p>
+                    <button id="reveal-joke" class="btn-joke">Reveal Punchline</button>
+                </div>
+
+                <button id="restart-btn" class="btn-secondary">Try Again</button>
+            </div>
+        </section>
+    </main>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
