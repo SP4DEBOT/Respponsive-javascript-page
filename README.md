@@ -22,7 +22,7 @@ QuizMaster/
 └── README.md
 ▶️ How to Run
 Clone the repository.
-git clone https://github.com/your-username/quizmaster.git
+git clone [repository-URL]
 Open the project folder.
 Double-click index.html or open it in your preferred web browser.
 
@@ -45,7 +45,7 @@ Add progress bar and animations
 
 📸 Screenshot
 
-<img width="949" height="948" alt="image" src="https://github.com/user-attachments/assets/7b325f32-096b-421d-bc46-e5e50951ca07" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/7b325f32-096b-421d-bc46-e5e50951ca07" />
 
 📄 License
 
